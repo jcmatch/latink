@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://latink.hk/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latink.hk/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://latink.hk/zh/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://latink.hk/tickets.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latink.hk/tickets.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://latink.hk/zh/tickets.html"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://latink.hk/partner.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latink.hk/partner.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://latink.hk/zh/partner.html"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://latink.hk/faqs.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latink.hk/faqs.html"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://latink.hk/zh/faqs.html"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://latink.hk/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://latink.hk/"/>
+    <xhtml:link rel="alternate" hreflang="zh-HK" href="https://latink.hk/zh/"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://latink.hk/zh/tickets.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://latink.hk/zh/partner.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://latink.hk/zh/faqs.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+</urlset>

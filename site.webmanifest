@@ -1,0 +1,22 @@
+{
+  "name": "The Latin Kaleidoscope 2027",
+  "short_name": "Latin K",
+  "description": "Latin American festival in Hong Kong, 27-28 February 2027.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#27134D",
+  "theme_color": "#3A1B6F",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "assets/images/brand/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/images/brand/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
