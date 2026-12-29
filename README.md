@@ -1,6 +1,6 @@
-# Latin K 2027 website
+# The Latin K 2027 website
 
-Static HTML, CSS and JavaScript site for The Latin Kaleidoscope 2027. Ready to host on Cloudflare Pages or GitHub Pages.
+Static HTML, CSS and JavaScript site for The Latin K 2027. Ready to host on Cloudflare Pages or GitHub Pages.
 
 ## Folder layout
 
@@ -9,6 +9,7 @@ Static HTML, CSS and JavaScript site for The Latin Kaleidoscope 2027. Ready to h
 - `css/` styles
 - `js/` scripts
 - `assets/` fonts, images and video used by the site
+- `partners-benefits/` partner benefits PDF
 
 Unused source images are not included.
 
@@ -42,6 +43,8 @@ GitHub browser uploads accept up to 100 files at a time. This site is under that
 - Buy Tickets links to https://www.mexcham.hk/
 - Ticket prices are TBC
 - 2027 programme is coming soon, except the Day 1 opening ceremony
-- Chinese pages are a first version; full copy can replace the placeholder notice later
+- Chinese pages are Traditional Chinese versions of the English pages
 - Partner form opens the visitor's email app to info@mexcham.hk and connect@louderglobal.com
+- Partner rates and benefits follow partners-benefits/partners-benefits-the-latin-k-2026.pdf
+- Food and Business are open all day during festival hours
 - Hero video: YouTube `uhXfDTUSeTI`

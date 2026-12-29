@@ -141,20 +141,34 @@
     form.addEventListener("submit", function (event) {
       event.preventDefault();
       const data = new FormData(form);
-      const lines = [
-        "Latin K 2027 partner enquiry",
-        "Company: " + (data.get("company") || ""),
-        "Contact: " + (data.get("name") || ""),
-        "Email: " + (data.get("email") || ""),
-        "Phone: " + (data.get("phone") || ""),
-        "Interest: " + (data.get("interest") || ""),
-        "Booths / add-ons: " + (data.get("details") || ""),
-        "",
-        data.get("message") || ""
-      ];
+      const isZh = document.documentElement.lang === "zh-HK";
+      const subject = isZh ? "The Latin K 2027 合作查詢" : "The Latin K 2027 partner enquiry";
+      const lines = isZh
+        ? [
+            "The Latin K 2027 合作查詢",
+            "公司或機構：" + (data.get("company") || ""),
+            "聯絡人：" + (data.get("name") || ""),
+            "電郵：" + (data.get("email") || ""),
+            "電話：" + (data.get("phone") || ""),
+            "合作類別：" + (data.get("interest") || ""),
+            "攤位／加購：" + (data.get("details") || ""),
+            "",
+            data.get("message") || ""
+          ]
+        : [
+            "The Latin K 2027 partner enquiry",
+            "Company: " + (data.get("company") || ""),
+            "Contact: " + (data.get("name") || ""),
+            "Email: " + (data.get("email") || ""),
+            "Phone: " + (data.get("phone") || ""),
+            "Interest: " + (data.get("interest") || ""),
+            "Booths / add-ons: " + (data.get("details") || ""),
+            "",
+            data.get("message") || ""
+          ];
       const href =
         "mailto:info@mexcham.hk,connect@louderglobal.com" +
-        "?subject=" + encodeURIComponent("Latin K 2027 partner enquiry") +
+        "?subject=" + encodeURIComponent(subject) +
         "&body=" + encodeURIComponent(lines.join("\n"));
       window.location.href = href;
     });
