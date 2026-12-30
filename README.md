@@ -41,7 +41,7 @@ GitHub browser uploads accept up to 100 files at a time. This site is under that
 ## Current content notes
 
 - Buy Tickets links to https://www.mexcham.hk/
-- Ticket prices are TBC
+- Ticket prices: one-day HK$80, weekend HK$140 per adult; children under 13 enter free; workshops are independent of the entrance fee and workshop prices are TBC
 - 2027 programme is coming soon, except the Day 1 opening ceremony
 - Chinese pages are Traditional Chinese versions of the English pages
 - Partner form opens the visitor's email app to info@mexcham.hk and connect@louderglobal.com

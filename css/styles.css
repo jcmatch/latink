@@ -573,13 +573,26 @@ textarea {
 
 .pillar-grid,
 .card-grid,
-.ticket-grid,
 .weekend-grid,
 .join-grid,
 .sponsor-grid,
 .booth-grid {
   display: grid;
   gap: 16px;
+}
+
+.ticket-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: stretch;
+  gap: 16px;
+}
+
+.ticket-grid .ticket-card {
+  flex: 1 1 240px;
+  width: min(100%, 300px);
+  max-width: 300px;
 }
 
 .pillar-card,
@@ -948,16 +961,24 @@ textarea {
 }
 
 .sponsors h2 {
-  margin: 0 0 28px;
+  margin: 0 0 20px;
   text-align: center;
 }
 
+.sponsor-level {
+  margin-bottom: 36px;
+}
+
+.sponsor-level:last-of-type {
+  margin-bottom: 0;
+}
+
 .sponsor-logos {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   align-items: center;
-  justify-items: center;
+  gap: 20px;
 }
 
 .sponsor-logo {
@@ -968,6 +989,11 @@ textarea {
   aspect-ratio: 1 / 1;
   background: #fff;
   padding: 10px;
+}
+
+.sponsor-level-main .sponsor-logo {
+  width: 188px;
+  height: 188px;
 }
 
 .sponsor-logo img {
@@ -1168,10 +1194,8 @@ textarea {
     gap: 4px;
   }
   .header-actions { display: flex; }
-  .sponsor-logos { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .pillar-grid,
   .card-grid,
-  .ticket-grid,
   .weekend-grid,
   .sponsor-grid,
   .booth-grid {
@@ -1203,12 +1227,10 @@ textarea {
   .pillar-grid { grid-template-columns: repeat(5, 1fr); }
   .card-grid,
   .weekend-grid { grid-template-columns: repeat(3, 1fr); }
-  .ticket-grid { grid-template-columns: repeat(4, 1fr); }
   .sponsor-grid { grid-template-columns: repeat(3, 1fr); }
   .booth-grid { grid-template-columns: repeat(3, 1fr); }
   .join-grid { grid-template-columns: repeat(4, 1fr); }
   .stat-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .sponsor-logos { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
 @media (max-width: 759px) {
